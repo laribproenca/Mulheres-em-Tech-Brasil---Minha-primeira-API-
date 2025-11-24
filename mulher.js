@@ -4,7 +4,7 @@ const router = express.Router()
 const app = express()
 const porta = 3333
 
-function mostraMulher(request, response){ //sempre que a função for um verbo, tem que ter os atributos de request e response
+function mostraMulher(request, response){ //sempre que a função for um verbo do http, tem que ter os atributos de request e response
     // envia um objeto mulher
     response.json({
         nome: "Larissa Braga",
